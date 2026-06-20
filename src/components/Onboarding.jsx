@@ -33,7 +33,6 @@ export default function Onboarding({ onComplete }) {
       dailyGoal: goal
     };
 
-    localStorage.setItem('healthProfile', JSON.stringify(profileData));
     onComplete(profileData);
   };
 
